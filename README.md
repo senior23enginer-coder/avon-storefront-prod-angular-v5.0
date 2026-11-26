@@ -25,3 +25,16 @@ Consulta [package.json](./package.json) para comprobar los requisitos de Node.js
 ### Origen
 
 - [Repositorio de origen](https://github.com/mac2394q/avon-storefront-prod-angular-v5.0)
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Qué contiene esta revisión
+[BUILD_INFO](./BUILD_INFO) identifica la compilación y [package.json](./package.json) describe el paquete. [esm2015](./esm2015), [fesm2015](./fesm2015) y [bundles](./bundles) contienen los formatos de distribución. [public_api.d.ts](./public_api.d.ts) y [storefront-config.d.ts](./storefront-config.d.ts) sirven de referencia para integración TypeScript.
+### Integración
+Consulta la versión de Angular y Spartacus del proyecto consumidor antes de instalar el paquete. Revisa [cms-components](./cms-components), [cms-structure](./cms-structure) y [layout](./layout) para localizar el componente o comportamiento que buscas.
+### Verificación del consumidor
+Comprueba la resolución de dependencias, la importación del API público y la renderización del componente en una aplicación compatible. El manifiesto de esta revisión se usa como paquete y carece de scripts propios de compilación.
+
+<!-- station-x-repository-guide:end -->
